@@ -7,6 +7,10 @@
 
 Show modals, toasts, popovers and other overlays above your whole React Native app, **from anywhere**: a component, a hook or a plain function. No `isVisible` state needed.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rohit687/react-native-root-siblings-next/main/docs/demo.gif" width="300" alt="Example app adding, updating and removing overlays, then showing a toast, a modal and a portal" />
+</p>
+
 This is a TypeScript rewrite of [`react-native-root-siblings`](https://github.com/magicismight/react-native-root-siblings) with the same API. What changes compared with 5.0.1:
 
 | | `react-native-root-siblings` | **`react-native-root-siblings-next`** |
